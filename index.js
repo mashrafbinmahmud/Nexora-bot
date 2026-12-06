@@ -3,7 +3,7 @@ const mineflayer = require('mineflayer')
 function startBot() {
   const bot = mineflayer.createBot({
     host: 's2-nrxora-smp.mcsh.gg',
-    port: 25565,
+    port: 18748,
     username: 'Mr_NEXORA',
     version: '26.1',
     auth: 'offline'
