@@ -5,7 +5,7 @@ function startBot() {
     host: 's2-nrxora-smp.mcsh.gg',
     port: 25565,
     username: 'Mr_NEXORA',
-    version: false,
+    version: '26.1',
     auth: 'offline'
   })
 
